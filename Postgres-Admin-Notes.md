@@ -30,6 +30,17 @@ or use system service utilities. When system V init script is available, run
     service postgresql-9.4 start
 
 If there's a systemd service manager, then run
+
     systemctl enable postgresql-9.4.service
     systemctl start postgresql-9.4.service
 
+To remove Postgres 9.4, simply run
+
+    yum erase postgresql94*
+
+# Create database and user
+Add a new database user, or a role, using the `createuser` command. A database can be created using `createdb` command within a legitimate db user account. However, some permission issues may arise if the user is not assigned appropriate roles to create a database. The following command creates a user with the ability to create new databases.
+
+    createuser -d bai
+
+# Enable access from remote hosts

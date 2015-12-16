@@ -47,7 +47,5 @@ Add a new database user, or a role, using the `createuser` command. A database c
 The server configuration file is located at `$PGDATA/postgresql.conf`, which contains lines of `key = value` pairs that controls some of the server behaviors.
 
 ## Client authentication config
-The client authentication configuration file is located at `$PGDATA/pg_hba.conf`. Edit it to regulate how users can access the database from local and remote hosts.
-
-
+The client authentication configuration file is located at `$PGDATA/pg_hba.conf`. Edit it to regulate how the database server can be accessed from local and remote hosts.
 

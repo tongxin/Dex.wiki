@@ -38,9 +38,16 @@ To remove Postgres 9.4, simply run
 
     yum erase postgresql94*
 
-# Create database and user
+## Create database and user
 Add a new database user, or a role, using the `createuser` command. A database can be created using `createdb` command within a legitimate db user account. However, some permission issues may arise if the user is not assigned appropriate roles to create a database. The following command creates a user with the ability to create new databases.
 
     createuser -d bai
 
-# Enable access from remote hosts
+## Server config
+The server configuration file is located at `$PGDATA/postgresql.conf`, which contains lines of `key = value` pairs that controls some of the server behaviors.
+
+## Client authentication config
+The client authentication configuration file is located at `$PGDATA/pg_hba.conf`. Edit it to regulate how users can access the database from local and remote hosts.
+
+
+

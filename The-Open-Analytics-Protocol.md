@@ -12,7 +12,7 @@ OA is designed with an orientation towards building a REST like analytics servic
 
 # Data model
 
-An extensible data model is built in with OA to facilitate both the design choice and performance tuning. 
+An extensible data model is built in with OA to facilitate both the application logic composition and performance tuning.  
 
 # Resource life time management
 

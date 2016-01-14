@@ -5,9 +5,10 @@ The Open Analytics (OA) Protocol is an application-level protocol for orchestrat
 # Service model
 
 OA is designed with an orientation towards building a REST like analytics service architecture. Like RESTful services, OA services should conform to the following constraints: 
- - service takes the form of request and response 
- - stateless, meaning no application context is maintained between requests on the server
- - unified identification of resources
+ - service takes the form of request and response. In general the request syntax determines the type of requested service which can be data, data summary, and computation.
+ - protocol supports three categories of data computation: built-in methods, inline scripts and server functions. Built-in methods are a small set of basic analytics functions defined in the protocol, e.g., data summary. In-line scripts are short programs embedded in the requests to be executed by the service provider. A server function is site-specific function offered by a particular server and is identified as distinct resource within the server namespace. 
+ - stateless, meaning no application context is maintained between requests on the server. References to the required resources must be included in the request.
+ - unified identification of resources. 
 
 # Data model
 

@@ -12,7 +12,7 @@ OA is designed with an orientation towards building a REST like analytics servic
 
 # Data model
 
-An extensible data model is built in with OA to facilitate both application logic composition and performance tuning. In the OA data model, a data set is organized as a group of named vectors of the same size. Following the naming convention commonly adopted by popular data platforms, we also call this kind of data set data frames. 
+An extensible data model is built in with OA to facilitate both application logic composition and performance tuning. The core of the OA data model is the representation of data in data sets, each being a group of named vectors of the same size. Following the naming convention commonly adopted by popular data platforms, we also call this kind of data sets data frames. 
 
 # Resource life time management
 

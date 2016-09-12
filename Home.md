@@ -1,1 +1,1 @@
-Welcome to the pgx wiki!
+Welcome to the Dex wiki!

@@ -15,6 +15,11 @@ Like RESTful services, OA services should conform to the following constraints:
 
 An extensible data model is built in with OA to facilitate both application logic composition and performance tuning. The core of the OA data model is the representation of data in data sets, each being a group of named vectors of the same size. Following the naming convention commonly adopted by popular data platforms, we also call this kind of data sets data frames. 
 
+# Control channel and data channel
+
+Constituent nodes(agents) communicate over two types of channels, the control channels and the data channels. Individual data agents and the service controller exchange commands and responses over dedicated control channels whereas across data agents data channels are set up for communicating bulk data blocks. 
+
+
 # Resource life time management
 
  

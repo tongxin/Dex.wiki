@@ -19,6 +19,11 @@ An extensible data model is built in with OA to facilitate both application logi
 
 Constituent nodes(agents) communicate over two types of channels, the control channels and the data channels. Individual data agents and the service controller exchange commands and responses over dedicated control channels whereas across data agents data channels are set up for communicating bulk data blocks. 
 
+# Controller and controlling context
+
+Controlling context, or Dex context, maintains the global state and the name-to-resource mapping throughout the entire OA session. 
+
+
 
 # Resource life time management
 

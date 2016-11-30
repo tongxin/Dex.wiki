@@ -42,7 +42,14 @@ dex_row_apply (df, function)
 ```
 dex_join (df, df1, ...)
 dex_union (df, df1, ...)
-dex_dup (df, df1)
+dex_duplicate (df, df1)
+dex_project (df, cols, ...)
 ```
 ...
 
+## iterators
+
+```
+dex_row_iterator (df, partition)
+
+```

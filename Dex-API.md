@@ -18,8 +18,8 @@ with dex_session (server, ... )
 ## create Dex data frame; link data frame to db table
 
 ```
-dex_dataframe (name, type)
-dex_dataframe_from (name, type, table)
+dex_dataframe (name, type, partition)
+dex_dataframe_from (name, type, partition, table)
 dex_dataframe_link (name, table)
 ```
 
@@ -44,6 +44,7 @@ dex_join (df, df1, ...)
 dex_union (df, df1, ...)
 dex_duplicate (df, df1)
 dex_project (df, cols, ...)
+dex_repartition (df, df1, partition)
 ```
 ...
 

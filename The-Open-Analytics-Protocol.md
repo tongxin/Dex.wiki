@@ -21,10 +21,11 @@ Constituent nodes(agents) communicate over two types of channels, the control ch
 
 # Protocol
 
-The OA protocol stipulates the representations and meanings of the OA control messages.
+The OA protocol defines the format of command messages exchanged between OA agents. 
 
+# API
 
- 
+The API defines the set of functionalities that OA services expose to the users. The API draws a clear line of abstraction between the internal and external domains of Dex. 
 
 # Controller and controlling context
 

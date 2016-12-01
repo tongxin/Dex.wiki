@@ -35,6 +35,7 @@ When a data frame is linked to a db table, it's not materialize. Later, material
 dex_apply (df, function, ... )
 dex_group_apply (df, function, groupby)
 dex_row_apply (df, function)
+dex_filter (df, predicate)
 ```
 
 ## transform data frames

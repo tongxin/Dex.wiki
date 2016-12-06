@@ -5,9 +5,12 @@ The run time environment that maintains all the required management facilities f
 ```
 DexEnv {
     _rpcService: RpcService
-    _dexLookupSerivce: DexLoopupService
-
+    _streamService: StreamService
+    _dexLookupSerivce: DexLookupService
+    _lowerDexAddress: RpcAddress 
+    _upperDexAddress: RpcAddress
 }
+
 ```
 
 ## dex.Dex

@@ -49,3 +49,6 @@ The server configuration file is located at `$PGDATA/postgresql.conf`, which con
 ## Client authentication config
 The client authentication configuration file is located at `$PGDATA/pg_hba.conf`. Edit it to regulate how the database server can be accessed from local and remote hosts.
 
+
+# Build from source code
+Try ``make maintainer-clean'' if rebuild fails due to uncleaned generated files.

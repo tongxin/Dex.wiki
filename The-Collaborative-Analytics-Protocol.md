@@ -4,8 +4,8 @@ The Collaborative Analytics Protocol is an application-level protocol for orches
 
 # Service model
 
-OA advocates an active data service model as a basis for building federated data analytics systems. Messages may contain actions to be invoked on the data sets addressed along the messages. With active messages a better data-computation co-location can be achieved for reduced data movement over the network. In addition to being active, another design benefit for using OA messages is the easy composition of complex functions out of completing a group of simple messages each requests a unit of work or a continuous service related to a data stream. For instance, a message to complete function F over D could be decomposed into two phases if F applies D equals F1 applies D followed by application of F2. In other cases, if data set D is partitioned into D1 and D2, then a data parallel function F can be turned into duplicated messages over data partitions D1 and D2. A third type of service composition which is also widely used in building ETL like data pipeline is a network of stream based services connected with message pipes. In OA, message pipes are implemented as data sets with special properties such as timestamps and usage count. Streams are also subject to policy controlled automatic memory management.  
-Like RESTful services, OA services should conform to the following constraints: 
+Collaborative Analytics centers around a platform neutral abstraction of data and computation. The framework advocates an active service model for building federated data analytics systems. Active messages enclose functions to be invoked on the data sets addressed along the messages. Active messages provide effective means for data colocation for reduced data movement over the network. Moreover, we can compose a complex data analytics function using a series of simple active messages which are pipelined together through their input and output streams. For instance, a message to complete function F over D could be decomposed into two phases if F applies D equals F1 applies D followed by application of F2. In other cases, if data set D is partitioned into D1 and D2, then a data parallel function F can be turned into duplicated messages over data partitions D1 and D2. A third type of service composition which is also widely used in building ETL like data pipeline is a network of stream based services connected with message pipes. In OA, message pipes are implemented as data sets with special properties such as timestamps and usage count. Streams are also subject to policy controlled automatic memory management.  
+Like RESTful services, collaborative analytics services should satisfty the following constraints: 
  - service takes the form of request and response. In general the request syntax determines the type of requested service which can be data, data summary, and computation.
  - protocol supports three categories of data computation: built-in methods, inline scripts and server functions. Built-in methods are a small set of basic analytics functions defined in the protocol, e.g., data summary. In-line scripts are short programs embedded in the requests to be executed by the service provider. A server function is site-specific function offered by a particular server and is identified as distinct resource within the server namespace. 
  - stateless, meaning no application context is maintained between requests on the server. References to the required resources must be included in the request.
@@ -13,15 +13,20 @@ Like RESTful services, OA services should conform to the following constraints:
 
 # Data model
 
-An extensible data model is built in with OA to facilitate both application logic composition and performance tuning. The core of the OA data model is the representation of data in data sets, each being a group of named vectors of the same size. Following the naming convention commonly adopted by popular data platforms, we also call this kind of data sets data frames. 
+An extensible data model is built in to facilitate both application logic composition and performance tuning. The central part of the data model are the logical representation and the global physical identification of data in data sets. We support two types of data sets, Dataframe and DataCube. A dataframe is a one dimensional list of data records with a fixed record type, which is the dataframe's schema. A datacube is multi-dimensional data array of a scalar type. Physically, dataframes and datacubes can be decomposed into a series of data partitions or data blocks, which form the target units of data query end points. Each data block is assigned a unique global id once it's created. 
+
+# Computation model
+
+OP:OPTYPE INPUTS OUTPUTS PARAMS 
+
 
 # Control channel and data channel
 
-Constituent nodes(agents) communicate over two types of channels, the control channels and the data channels. Individual data agents and the service controller exchange commands and responses over dedicated control channels whereas across data agents data channels are set up for communicating bulk data blocks. 
+Constituent nodes(agents) communicate over two types of channels: the control channels and the data channels. Servers exchange commands and responses over dedicated control channels whereas data channels are set up for transferring bulk data blocks. 
 
 # Protocol
 
-The OA protocol defines the format of command messages exchanged between OA agents. 
+The protocol defines the format of command messages exchanged between server agents. 
 
 # API
 

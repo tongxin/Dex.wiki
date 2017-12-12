@@ -17,10 +17,7 @@ An extensible data model is built in to facilitate both application logic compos
 
 # Embedded script
 
-The active message encloses a script which defines the actions to be taken at the recipient. 
-
-
-OP:OPTYPE INPUTS OUTPUTS PARAMS 
+The active message encloses a script which programs the actions to be taken once the message is received. The language of the script is formally defined as a functional language over data vectors and data frames.
 
 
 # Control channel and data channel
